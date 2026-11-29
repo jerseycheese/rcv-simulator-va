@@ -10,7 +10,7 @@ Built for Virginia, but forks cleanly for any state.
 
 ## Why this exists
 
-After surveying the open-source RCV tools (FairVote, NYC Civic Engagement Commission, GitHub) the voter-education shape was missing. There are tabulator libraries, results visualizers, poll-running platforms, and voting-method comparison sites — but nothing where a curious voter can rank one sample election and walk through what RCV actually does with their ballot. That's the gap this fills.
+Practice ballots already exist, including the [RCV123](https://www.rcv123.org/) one that [Virginia's Department of Elections](https://www.elections.virginia.gov/casting-a-ballot/ranked-choice-voting/) embeds. This simulator concentrates on what happens after you rank: it walks through a sample election round by round in plain language, shows where your ballot goes, and compares the result with a plurality count. It's open source and static, so another group can fork it.
 
 ## MVP scope
 
