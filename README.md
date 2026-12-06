@@ -32,12 +32,24 @@ Stretch: custom candidate lists, embed-friendly version any org can drop into th
 
 ## Getting started
 
+You need Node 24 and npm. CI runs Node 24, and `npm test` runs the TypeScript test files directly, which older Node versions can't do.
+
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+The dev script prints the URL when it starts. In the main checkout that is http://localhost:3000. A linked git worktree gets its own port between 3001 and 3899, so use the printed URL. `PORT=3050 npm run dev` picks the port yourself. CLAUDE.md has the details.
+
+Two things look scary but are fine. `npm install` prints a deprecated `tar` warning and an audit count. Next.js also warns about "multiple lockfiles" if your checkout sits inside another one, such as a worktree under `.claude/worktrees/`.
+
+To run the checks:
+
+```bash
+npm test
+npm run type-check
+npm run lint
+```
 
 To produce the static site:
 
