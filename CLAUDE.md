@@ -14,7 +14,9 @@ Port logic (`scripts/worktree-port.cjs`):
 - Linked worktrees: a stable hash of the worktree path mapped into 3001–3899, so each worktree keeps its own port across sessions.
 - Override: `PORT=3050 npm run dev` wins.
 
-Verify: the dev script prints the chosen port; `curl -s localhost:<port> | head -1` returns HTML. Don't hardcode 3000 in tooling — only the main checkout owns it, and narraitor's dev server also defaults to 3000, so don't run both main checkouts at once.
+Needs Node 24 (what CI runs). `npm install` prints a deprecated `tar` warning and an audit count, and Next warns about multiple lockfiles when a worktree sits inside another checkout. Both are harmless.
+
+Verify: the dev script prints the chosen port; `curl -s localhost:<port> | head -1` returns HTML. Don't hardcode 3000 in tooling — only the main checkout owns it, and the narraitor project's dev server (a separate repo) also defaults to 3000, so don't run both main checkouts at once.
 
 ## Test and lint
 
