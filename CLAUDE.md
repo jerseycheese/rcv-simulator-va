@@ -46,6 +46,7 @@ scripts/          dev.sh, worktree-port.cjs, kill-port.sh (port management)
                   deploy.yml (publishes to GitHub Pages on every push to main)
 PRODUCT.md        users, purpose, and the non-partisan and plain-language constraints
 DESIGN.md         palette tokens, typography, and the accessibility floor
+docs/comparables.md  other RCV learning tools and how this one compares
 ```
 
 ## Hard rules
