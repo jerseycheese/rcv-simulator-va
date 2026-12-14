@@ -1,7 +1,7 @@
 # Comparables
 
-Other tools that help people learn ranked choice voting (RCV), and how this simulator compares. They're
-fellow education projects, and each does something this one doesn't. Checked monthly.
+Other tools that help people learn ranked choice voting (RCV), and how this simulator compares. Many
+of them do things this one doesn't. Checked monthly.
 
 Evidence tiers: **verified** = read from the tool or its own pages; **secondary** = someone else's
 description.
@@ -26,7 +26,7 @@ the open issue.
 | Your ballot is counted with other ballots | Yes | Yes | Yes | Yes | No | No |
 | Round-by-round tallies | Yes | Yes | Yes | Yes | No | Yes |
 | Explains the count in plain language | Yes | Unknown | Yes | Unknown | Partial | Yes |
-| Traces your own ballot through each round | Yes | Unknown | Unknown | Unknown | Partial | No |
+| Traces your own ballot through each round | Yes | Unknown | Unknown | Unknown | No | No |
 | Compares the result with a plurality count | Yes | Unknown | Yes | Partial | No | Yes |
 | Animates votes moving between candidates | No | Yes | Unknown | Unknown | No | Yes |
 | Edit the other voters' ballots | No | Unknown | Unknown | No | No | Yes |
@@ -99,7 +99,7 @@ Things other tools offer that this one doesn't:
 | [RCVis](https://rcvis.com) | Charts of uploaded RCV results |
 | [GovFacts explorer](https://govfacts.org/tools/ranked-choice-voting-explorer/) | Steps through three preset scenarios |
 | [FairVote](https://fairvote.org/our-reforms/ranked-choice-voting/try-ranked-choice-voting/) | Points people to RankedVote and RCV123 |
-| [Ranked Choice Voting Resource Center](https://www.rcvresources.org/voters) | Videos and lessons (secondary) |
+| [Ranked Choice Voting Resource Center](https://www.rcvresources.org/voters) | Videos, webinars and fact sheets |
 
 ## Sources
 
