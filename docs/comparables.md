@@ -20,7 +20,7 @@ the open issue.
 | **The ballot** | | | | | | |
 | Rank a sample ballot yourself | Yes | Yes | Yes | Yes | Yes | No |
 | Grid ballot like the paper one | No | Yes | Yes | No | Yes | No |
-| Drag-and-drop ranking | No | Yes | Yes | Unknown | No | Unknown |
+| Drag-and-drop ranking | No | Yes | Yes | Unknown | No | No |
 | Teaches marking mistakes | No | Yes | Unknown | Unknown | Yes | Unknown |
 | **The count** | | | | | | |
 | Your ballot is counted with other ballots | Yes | Yes | Yes | Yes | No | No |
