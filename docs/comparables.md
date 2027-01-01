@@ -57,7 +57,7 @@ Things other tools offer that this one doesn't:
 
 ### RCV123
 
-[Site](https://www.rcv123.org/). Last checked: 2026-12-14
+[Site](https://www.rcv123.org/). Last checked: 2027-01-01
 
 - **What it is:** a free tool for making RCV ballots and practicing on sample ones. (verified)
 - **How it works:** three ballot styles, a training mode that points out marking mistakes, keyboard voting, animated vote transfers, and an embedding helper. ([feature list](https://www.rcv123.org/new-features), verified)
@@ -65,30 +65,30 @@ Things other tools offer that this one doesn't:
 
 ### RankedVote
 
-[Site](https://www.rankedvote.co/). Last checked: 2026-12-14
+[Site](https://www.rankedvote.co/). Last checked: 2027-01-01
 
 - **What it is:** a tool for running ranked choice contests, with a free plan and paid ones. (verified)
 - **How it works:** drag-and-drop or grid ballots, sample contests to try, and a results page. For elections, that page explains eliminations and inactive ballots in plain language, using that election's own numbers. ([feature guide](https://www.rankedvote.co/guides/using-rankedvote/key-features), verified)
 
 ### CNN: Get the scoop on ranked-choice voting
 
-[Interactive](https://www.cnn.com/interactive/politics/ranked-choice-voting-explained-dg/). Last checked: 2026-12-14
+[Interactive](https://www.cnn.com/interactive/politics/ranked-choice-voting-explained-dg/). Last checked: 2027-01-01
 
-- **What it is:** a news interactive published in June 2025. (verified)
+- **What it is:** a news interactive published in June 2025 and updated in November 2025. (verified)
 - **How it works:** rank up to five ice cream flavors and follow the count. The other ballots come from a survey of 974 Americans plus earlier visitors. (verified)
 
 ### Alameda County practice ballot
 
-[Practice ballot](https://www.alamedacountyca.gov/rov_app/rcv). Last checked: 2026-12-14
+[Practice ballot](https://www.alamedacountyca.gov/rov_app/rcv). Last checked: 2027-01-01
 
 - **What it is:** the county registrar's official practice ballot, in five languages. (verified)
 - **How it works:** mark a grid ballot with up to five ranks. It shows pictures of a correct ballot, a duplicate ranking and an overvote, then describes how a ballot marked like yours would be counted. It doesn't run a count. (verified)
 
 ### How Votes Flow
 
-[Simulator](https://vote.graydonwasil.com/). Last checked: 2026-12-14
+[Simulator](https://vote.graydonwasil.com/). Last checked: 2027-01-01
 
-- **What it is:** a one-page explanation of single-winner RCV with public [source code](https://github.com/Arrangedgodly/how-votes-flow). (verified)
+- **What it is:** a one-page explanation of single-winner RCV with public [source code](https://github.com/gradywasil/how-votes-flow). (verified)
 - **How it works:** arrange 100 fictional ballots in groups, or pick a ready-made scenario, then watch votes move as candidates are eliminated. It compares the first-round leader with the winner. (verified)
 
 ## Also in the market
@@ -103,4 +103,4 @@ Things other tools offer that this one doesn't:
 
 ## Sources
 
-Each tool's own pages, linked above, read 2026-12-14.
+Each tool's own pages, linked above, read 2027-01-01.
